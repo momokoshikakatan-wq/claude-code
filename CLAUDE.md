@@ -38,3 +38,12 @@ must set no permission mode at all. Do not skip or weaken the check.
 
 Keep each workflow's `permissions:` block minimal, and never print tokens or
 environment variables in workflow logs.
+
+## Always grill before starting work
+
+When the user gives a new work request (a feature, change, refactor, workflow
+edit, or anything that will modify the repository), invoke the `grill-me` skill
+(`.claude/skills/grill-me/SKILL.md`) first and do not start implementing until
+the interview is finished and the user approves the summarized plan. Skip it
+only for simple questions, replies within an ongoing grill, approvals of an
+agreed plan, or when the user explicitly says to skip it.
